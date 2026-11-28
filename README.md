@@ -27,9 +27,6 @@ mata kuliah Pemrograman Web.
 
 ## 🎯 Tujuan
 
-Dokumentasi pembelajaran dan pengembangan
-kemampuan Web Development.
+INGIN MENJADI HENGKER😎
 
 ---
-
-Maintained by nizarlabs
