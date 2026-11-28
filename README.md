@@ -1,69 +1,35 @@
-
 # 💻 PEMROGRAMAN WEB
 
-> Dokumentasi tugas, praktikum, dan project
-> mata kuliah Pemrograman Web.
+Repository kumpulan tugas dan praktikum
+mata kuliah Pemrograman Web.
 
-Repository ini menjadi pusat navigasi seluruh
-pembelajaran Pemrograman Web.
+## 📚 Daftar Tugas
 
-## 📚 Daftar Project dan Tugas
+| No | Project | Folder |
+|---|---|---|
+| 01 | HTML Dasar | HTML |
+| 02 | Website Berita TI | Tugas-03 |
+| 03 | JavaScript ES6 | Tugas-04 |
+| 04 | GitHub Profile Finder | Tugas-05 |
+| 05 | Vue 3 Starter | Tugas-06 |
+| 06 | Vue Mini SPA | Tugas-07 |
 
-### 01. Dasar HTML
-
-Repository: [HTML](https://github.com/nizarlabs/HTML)
-
-Materi dasar HTML dan struktur halaman web.
-
-### 02. Tugas 03 — Website Berita TI
-
-[ Lihat Repository ](https://github.com/nizarlabs/TUGAS-KE-3-MATKUL-PEMROGRAMAN-WEB)
-
-Teknologi: HTML, CSS, Flexbox, CSS Grid.
-
-### 03. Tugas 04 — JavaScript ES6
-
-[ Lihat Repository ](https://github.com/nizarlabs/TUGAS-KE-4-PEMROGRAMAN-WEB)
-
-Materi: Array, filter, map, reduce,
-destructuring, dan arrow function.
-
-### 04. Tugas 05 — GitHub Profile Finder
-
-[ Lihat Repository ](https://github.com/nizarlabs/TUGAS-KE-5-PEMROGRAMAN-WEB)
-
-Teknologi: HTML, CSS, JavaScript, GitHub API.
-
-### 05. Tugas 06 — Vue 3 Starter
-
-[ Lihat Repository ](https://github.com/nizarlabs/TUGAS-KE-6)
-
-Teknologi: Vue 3 dan Vite.
-
-### 06. Tugas 07 — Vue Mini SPA
-
-[ Lihat Repository ](https://github.com/nizarlabs/TUGAS-KE-7)
-
-Teknologi: Vue 3, Vite, Pinia, Vue Router.
-
----
-
-## 🛠️ Teknologi yang Dipelajari
+## 🛠️ Teknologi
 
 - HTML5
 - CSS3
 - JavaScript ES6+
 - Vue.js
-- Node.js
+- Pinia
+- Vue Router
+- Vite
 - Git & GitHub
-- REST API
 
 ## 🎯 Tujuan
 
-Mendokumentasikan proses belajar,
-mengelola hasil praktikum, dan membangun
-portfolio sebagai Web Developer.
+Dokumentasi pembelajaran dan pengembangan
+kemampuan Web Development.
 
 ---
 
-**Maintained by nizarlabs**
+Maintained by nizarlabs
