@@ -1,0 +1,40 @@
+### 1. Cek apakah API berjalan
+GET http://localhost:8787/
+
+### 2. Ambil semua data inventaris
+GET http://localhost:8787/api/inventaris
+
+### 3. Ambil detail barang INV001
+GET http://localhost:8787/api/inventaris/INV001
+
+### 4. Coba ID yang tidak ditemukan (seharusnya 404)
+GET http://localhost:8787/api/inventaris/INV999
+
+### 5. Tambahkan barang baru (seharusnya 201)
+POST http://localhost:8787/api/inventaris
+Content-Type: application/json
+
+{
+  "id": "INV005",
+  "nama": "Komputer Acer",
+  "kategori": "Komputer",
+  "jumlah": 10,
+  "kondisi": "Baik",
+  "lokasi": "Laboratorium Komputer"
+}
+
+### 6. Periksa lagi daftar inventaris setelah POST
+GET http://localhost:8787/api/inventaris
+
+### 7. Uji input salah (seharusnya 400)
+POST http://localhost:8787/api/inventaris
+Content-Type: application/json
+
+{
+  "id": "INV006",
+  "nama": "",
+  "kategori": "Router",
+  "jumlah": -2,
+  "kondisi": "Baik",
+  "lokasi": "Ruang Server"
+}

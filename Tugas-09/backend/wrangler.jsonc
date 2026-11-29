@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "praktikum-hono-inventaris",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-29"
+}
